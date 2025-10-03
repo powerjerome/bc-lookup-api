@@ -313,6 +313,11 @@ class PerformanceTimer:
             return time.time() - self.start_time
         return self.end_time - self.start_time
     
+    @property
+    def elapsed(self):
+        """Get elapsed time in seconds (property for convenience)."""
+        return self.elapsed_time()
+    
 
 
 
