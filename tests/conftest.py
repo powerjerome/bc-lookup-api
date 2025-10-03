@@ -7,6 +7,7 @@ used across all test modules.
 
 import asyncio
 import os
+import sys
 import tempfile
 from pathlib import Path
 from typing import AsyncGenerator, Generator
@@ -16,6 +17,10 @@ import pandas as pd
 import pytest
 from fastapi.testclient import TestClient
 from httpx import AsyncClient
+
+# Add project root to Python path
+project_root = Path(__file__).parent.parent
+sys.path.insert(0, str(project_root))
 
 from app.main import app
 from app.core.config import settings
