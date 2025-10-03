@@ -63,10 +63,10 @@ Watch the complete API demonstration and testing walkthrough:
 **Windows:**
 ```batch
 # PowerShell
-.\setup.ps1
+.\scripts\setup.ps1
 
 # Command Prompt
-setup.bat
+scripts\setup.bat
 ```
 
 **Manual Setup:**

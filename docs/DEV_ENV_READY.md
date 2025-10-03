@@ -10,9 +10,9 @@ Your development environment for the BC Assessment Value Lookup API is now ready
 - **`assessments.csv`** - Sample BC assessment data with 10 addresses
 
 ### Setup and Documentation Files
-- **`SETUP.md`** - Comprehensive setup guide with troubleshooting
-- **`setup.bat`** & **`setup.ps1`** - Automated setup scripts
-- **`start_server.bat`** & **`start_server.ps1`** - Server startup scripts
+- **`docs/SETUP.md`** - Comprehensive setup guide with troubleshooting
+- **`scripts/setup.bat`** & **`scripts/setup.ps1`** - Automated setup scripts
+- **`scripts/start_server.bat`** & **`scripts/start_server.ps1`** - Server startup scripts
 - **`.gitignore`** - Git ignore file for Python projects
 
 ## 🚀 Next Steps
@@ -36,10 +36,10 @@ After installing Python, choose one of these setup methods:
 **Method 1: Automated Setup (Recommended)**
 ```powershell
 # Double-click or run in PowerShell:
-.\setup.ps1
+.\scripts\setup.ps1
 
 # Or use batch version:
-.\setup.bat
+.\scripts\setup.bat
 ```
 
 **Method 2: Manual Setup**
@@ -57,7 +57,7 @@ pip install -r requirements.txt
 ### 3. Start the Server
 ```powershell
 # Automated start
-.\start_server.ps1
+.\scripts\start_server.ps1
 
 # Or manual start
 .\venv\Scripts\Activate.ps1
@@ -145,7 +145,7 @@ The `assessments.csv` file contains 10 sample addresses you can test with:
 
 ## 🛠️ Troubleshooting
 
-If you encounter issues, check the `SETUP.md` file for detailed troubleshooting steps.
+If you encounter issues, check the `docs/SETUP.md` file for detailed troubleshooting steps.
 
 ---
 

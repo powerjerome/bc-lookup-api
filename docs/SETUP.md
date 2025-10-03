@@ -96,9 +96,17 @@ Invoke-WebRequest -Uri "http://127.0.0.1:8000/assessment?address=1366%20Kings%20
 bc-lookup-api/
 ├── main.py              # FastAPI application
 ├── requirements.txt     # Python dependencies
-├── assessments.csv      # Sample assessment data
+├── data/
+│   └── assessments.csv  # Sample assessment data
+├── scripts/             # Setup and utility scripts
+│   ├── setup.bat       # Windows batch setup
+│   ├── setup.ps1       # PowerShell setup
+│   ├── start_server.bat # Start server (batch)
+│   └── start_server.ps1 # Start server (PowerShell)
+├── docs/
+│   ├── SETUP.md        # This setup guide
+│   └── DEV_ENV_READY.md # Development environment guide
 ├── venv/               # Virtual environment (created after setup)
-├── SETUP.md            # This setup guide
 └── README.md           # Project documentation
 ```
 
