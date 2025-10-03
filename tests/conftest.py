@@ -313,10 +313,7 @@ class PerformanceTimer:
             return time.time() - self.start_time
         return self.end_time - self.start_time
     
-    @property
-    def elapsed(self):
-        """Get elapsed time in seconds (property for convenience)."""
-        return self.elapsed_time()
+
 
 
 def create_large_dataset(size: int = 1000) -> pd.DataFrame:
